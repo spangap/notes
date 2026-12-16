@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none"
+     stroke="#eef3f8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Notes: a page with a pen writing on it, open where the pen comes in -->
+  <path d="M30 10 H15 a5 5 0 0 0 -5 5 V49 a5 5 0 0 0 5 5 H49 a5 5 0 0 0 5 -5 V34"/>
+  <path d="M46.5 8.5 a4.6 4.6 0 0 1 6.5 6.5 L33 35 L24 38 L27 29 Z"/>
+</svg>

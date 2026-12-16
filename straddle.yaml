@@ -1,0 +1,23 @@
+# spangap/notes — notes, Apple style: a list titled by each note's first line,
+# a new-note button, and the text — on the device screen and in the browser.
+#
+# Storage is the API: every note is s.notes.<id>.{text,mtime}, in its own
+# storage file, and both surfaces edit those keys directly, so a note written
+# on the device shows in the browser as it is typed, and the other way round.
+schema_version: 1
+name: spangap/notes
+prefix: notes
+version: 0.1.0
+firmware: esp-idf
+browser: browser
+platforms: [idf]
+# NotesService gives each note its own storage file, whoever created it.
+# NotesApp is an LcdApp: its entry installs the launcher tile; the class lives
+# under conditional/spangap-lcd/, so without the screen staged it compiles
+# nowhere and the browser window is all that remains.
+services:
+  - { class: NotesService, header: notes.h }
+  - { class: NotesApp, header: notes_app.h, when: spangap/spangap-lcd }
+# Adds the "Notes" Dock app and self-mounts its window.
+browser_register:
+  - call: registerNotes

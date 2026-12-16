@@ -1,0 +1,18 @@
+{
+  "name": "notes",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Notes — titled by their first line, kept in device storage.",
+  "license": "Apache-2.0",
+  "exports": {
+    "./modules/*": "./src/modules/*.ts",
+    "./panels/*.vue": "./src/panels/*.vue",
+    "./lib/*": "./src/lib/*.ts"
+  },
+  "peerDependencies": {
+    "vue": "^3.5.0",
+    "quasar": "^2.17.0",
+    "pinia": "^3.0.4",
+    "spangap-browser": "*"
+  }
+}
